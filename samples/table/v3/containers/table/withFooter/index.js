@@ -21,6 +21,7 @@ const start = () => {
 
         // 1. Initial Render of the complete Table With Footer
         window.ks.jsonRenderers.build.table.render({
+            type: "withFooter",
             data,
             columns,
             options,
