@@ -1,6 +1,6 @@
 {
   "name": "json-renderers-build-table",
-  "version": "1.63.2",
+  "version": "1.63.3",
   "description": "Focused table specification builder driven by declarative instructions and options",
   "type": "module",
   "main": "src/index.js",
@@ -15,7 +15,7 @@
     "build": "npx @keshavsoft/build-cli"
   },
   "dependencies": {
-    "@keshavsoft/json-to-dom": "^42.1.6",
+    "@keshavsoft/json-to-dom": "^43.1.1",
     "json-renderers-run-instructions": "^1.22.3"
   }
 }
